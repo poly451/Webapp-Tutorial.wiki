@@ -4,3 +4,4 @@ Here are a few articles I found helpful:
 
 [Build a Simple, Static, Markdown-Powered Blog with Flask](http://www.jamesharding.ca/posts/simple-static-markdown-blog-in-flask/)
 
+[CSS color codes](https://www.rapidtables.com/web/css/css-color.html#gray)
